@@ -33,6 +33,9 @@ Need a reliable sd card and adapter. Often iotit failure is related to SD card (
 
    Run `ifconfig` in your terminal, there are some cases where more than one interface will have the same ip address. If this is the case then you may need to reboot your machine.
 
+##### Static ip not working on edison
+- If you set a static ip and it is not set correctly the first time you log into the device (via usb) then you may need to reset the device. After that the ip that you set should be the device ip every time.
+
 ## Beaglebone
 
 ## Nano Pi
