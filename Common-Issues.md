@@ -16,6 +16,7 @@ Need a reliable sd card and adapter. Often iotit failure is related to SD card (
 
 #### Raspberry Pi
 
+##### I cannot ssh to raspberry. In recent versions of rasbian ssh is off by default. To turn it on create an empty file called `ssh` in the boot directory. For more information please see the official documentation from raspberry pi [here](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/)
 #### Edison 
 
 ##### Edison is not detected
@@ -33,8 +34,12 @@ Need a reliable sd card and adapter. Often iotit failure is related to SD card (
 
    Run `ifconfig` in your terminal, there are some cases where more than one interface will have the same ip address. If this is the case then you may need to reboot your machine.
 
-##### Static ip not working on edison
-- If you set a static ip and it is not set correctly the first time you log into the device (via usb) then you may need to reset the device. After that the ip that you set should be the device ip every time.
+##### Edison keeps asking for my password when updating settings. 
+- To avoid this on mac os install `ssh-copy-id`
+
+   ```
+   brew install ssh-copy-id
+   ```
 
 ## Beaglebone
 
